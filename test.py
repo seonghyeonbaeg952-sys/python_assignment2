@@ -1,5 +1,5 @@
 def hello():
-    print("Hello, SeongHyeonBaeg! Good to meet you")
+    print("Hello!")
 
 hello()
 
